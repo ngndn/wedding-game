@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucky Draw · Wedding</title>
+<link rel="preload" href="fonts/cda-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cda-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="canvas">
+    <header class="hdr">
+      <div class="hdr-eyebrow">Bride <span class="heart">♥</span> Groom</div>
+      <h1 class="hdr-title">Lucky Draw</h1>
+      <div class="hdr-result" id="result" aria-live="polite"></div>
+    </header>
+    <div class="ngr-frame" id="frame"></div>
+    <div id="grid"></div>
+    <button type="button" class="ngr-start" id="start" aria-label="Quay số (Space)" title="Quay số (Space)">
+      <svg viewBox="0 0 24 24" width="80" height="80" aria-hidden="true"><path fill="currentColor" d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.78-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
+    </button>
+    <div class="party" id="party" hidden>
+      <div class="party-bg"></div>
+      <div class="party-rays"></div>
+      <h2 class="party-title">Chúc mừng!</h2>
+      <div class="party-fig party-bride"><div class="hop" id="partyBride"></div></div>
+      <div class="party-card"><div class="party-strings"></div><div class="party-num"><small>Số may mắn</small><b id="partyNum"></b></div></div>
+      <div class="party-fig party-groom"><div class="hop" id="partyGroom"></div></div>
+      <div class="party-kiss">♥</div>
+      <p class="party-sub" id="partySub"></p>
+      <p class="party-hint">Bấm bất kỳ đâu hoặc Space để tiếp tục</p>
+    </div>
+    <footer class="ftr">Bấm vào ô để chọn số · Space để quay</footer>
+  </div>
+</div>
+<script src="chibi.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
